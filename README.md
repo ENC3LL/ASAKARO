@@ -11,7 +11,7 @@
 
 <div align="center">
 
-### 🔗 [DOWNLOAD EDITOR / СКАЧАТЬ РЕДАКТОР](https://enc3ll.github.io/asakaro)
+### 🔗 [DOWNLOAD EDITOR / СКАЧАТЬ РЕДАКТОР](https://vyarey.github.io/asakaro)
 
 <img width="100%" src="https://github.com/user-attachments/assets/b4dccac3-ebd3-43c4-9dcd-36cde8cb79fa" alt="Asakaro Interface" />
 
