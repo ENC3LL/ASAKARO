@@ -48,5 +48,5 @@ The project was built entirely from scratch using **TypeScript**, **HTML**, and 
 * **Кастомный движок:** Вся логика работы редактора написана на чистом TypeScript без сторонних библиотек.
 
 ---
-*Created by [ENC3LL](https://github.com/ENC3LL)*
+*Created by [VYAREY](https://github.com/VYAREY)*
 
